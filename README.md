@@ -48,7 +48,7 @@ HR Analytics Dashboard
 
 Example:  
 ```
-![HR Analytics Dashboard](HR_Analysis_Dashboard.png)
+[![HR Analytics Dashboard](HR_Analysis_Dashboard.png)](https://github.com/siprakundu2004-alt/HR-Analytics-PowerBI-Dashboard/blob/main/HR-Analysis-Dashboard.png)
 ```
 
 ---
