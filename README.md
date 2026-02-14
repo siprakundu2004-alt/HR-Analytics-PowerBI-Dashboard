@@ -1,11 +1,6 @@
 # 🧾 HR Analytics Dashboard
 *Uncover workforce trends & reduce attrition with data*
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-000000?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDMyIDMyIj48cGF0aCBkPSJNMjYgMTBhMTAgMTAgMCAwIDEtMTAgMTAgMTAgMTAgMCAwIDEtMTAtMTAgMTAgMTAgMCAwIDEgMTAtMTAgMTAgMTAgMCAwIDEgMTAgMTB6IiBmaWxsPSIjZmZmIi8+PC9zdmc+&logoColor=white)
-![Power Query](https://img.shields.io/badge/Power_Query-00A4EF?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDMyIDMyIj48cGF0aCBkPSJNMjYgMTBhMTAgMTAgMCAwIDEtMTAgMTAgMTAgMTAgMCAwIDEtMTAtMTAgMTAgMTAgMCAwIDEgMTAtMTAgMTAgMTAgMCAwIDEgMTAgMTB6IiBmaWxsPSIjZmZmIi8+PC9zdmc+&logoColor=white)
-
 ---
 
 ## 📋 Table of Contents
@@ -85,9 +80,9 @@ The **HR Analytics Dashboard** is an interactive Power BI solution designed to h
 **Sipra Kundu**  
 Data Analyst & AI Enthusiast | Machine Learning Explorer
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/siprakundu2004-alt)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![Power BI](https://img.shields.io/badge/Power%20BI%20Projects-F2C811?style=flat&logo=powerbi&logoColor=black)](https://github.com/siprakundu2004-alt?tab=repositories)
+[![GitHub](https://github.com/siprakundu2004-alt)
+[![LinkedIn](https://www.linkedin.com/in/sipra-kundu-50874232b/)
+
 
 ---
 
