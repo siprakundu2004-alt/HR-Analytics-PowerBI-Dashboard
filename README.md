@@ -55,7 +55,7 @@ The **HR Analytics Dashboard** is an interactive Power BI solution designed to h
   - Attrition Trend by Years at Company  
 
 - **Professional Design**  
-  Clean dark‑themed layout with intuitive navigation and consistent color coding.
+  
 
 ---
 
